@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.Python
+build/
+dist/
+
+# Tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Streamlit
+.streamlit/secrets.toml
+
+# ---------------------------------------------------------------------
+# Company data pack - NOT redistributed.
+# Place the three CSV files from the operator's dataset folder in data/
+# (see README, "Dataset placement").  Only the .gitkeep is tracked.
+# ---------------------------------------------------------------------
+data/*
+!data/.gitkeep
+
+# Generated artefacts.  They are reproducible with `python main.py`, so they are
+# not tracked by default.  Delete these three lines if the reviewer wants the
+# generated outputs committed alongside the code.
+outputs/
+figures/
+documents/*.pdf
+documents/*.pptx

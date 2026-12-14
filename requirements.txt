@@ -1,0 +1,17 @@
+# Tested on Python 3.11 - 3.13 (Windows, Linux, macOS).
+# Only open-source, locally runnable solvers are used: HiGHS, through SciPy's
+# bundled bindings for the production engine and through highspy for the Pyomo
+# cross-check.  No commercial licence is required.
+
+numpy>=1.26,<3
+pandas>=2.1,<4
+scipy>=1.11,<2            # scipy.optimize.milp / linprog -> HiGHS
+highspy>=1.7,<7           # HiGHS for the Pyomo cross-check
+Pyomo>=6.7,<8             # declarative restatement of the model (cross-check only)
+matplotlib>=3.8,<4        # static figures for the report and the deck
+plotly>=5.18,<7           # interactive charts in the dashboard
+streamlit>=1.30,<2        # dashboard
+python-pptx>=0.6.23,<2    # technical presentation
+reportlab>=4.0,<6         # technical report PDF
+openpyxl>=3.1,<4          # data-quality workbook
+pytest>=7.4,<10           # test suite
